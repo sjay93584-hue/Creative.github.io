@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Art Store</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+
+header {
+  background: #222;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1529429617124-95b109e86bb8') no-repeat center/cover;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>My Creative Art Store</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Handmade Art & 3D Showpieces</h1>
+  <p>Unique | Creative | Handmade with Love</p>
+</section>
+
+<section class="section" id="products">
+  <h2>Our Products</h2>
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1582582429416-8e3e9b0f65d9">
+      <h3>Handmade Painting</h3>
+      <p>Beautiful wall art</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+      <h3>3D Showpiece</h3>
+      <p>Creative decorative item</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4">
+      <h3>Craft Gift</h3>
+      <p>Perfect for gifting</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h2>About Us</h2>
+  <p>We create handmade art, creative crafts, and unique 3D showpieces. Each product is made with passion and creativity.</p>
+</section>
+
+<section class="section" id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: yourname@email.com</p>
+  <p>Phone: +91 XXXXX XXXXX</p>
+</section>
+
+<footer>
+  <p>© 2026 My Creative Store</p>
+</footer>
+
+</body>
+</html>
